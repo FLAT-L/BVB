@@ -1,0 +1,19 @@
+Binary Vector Boost (BVB)
+Copyright 2026 Chunhui Li and Churui Peng.
+
+This distribution contains the BVB algorithm, a criterion adapter, numerical
+checks, and an algorithm manuscript. It implements the clipped policy objective
+introduced in PPO and a trajectory-batch interface developed alongside the
+verl-agent / GiGPO training framework.
+
+Related upstream projects:
+  verl-agent: https://github.com/langfengQ/verl-agent (Apache-2.0)
+  veRL: https://github.com/volcengine/verl (Apache-2.0)
+  WebShop: https://github.com/princeton-nlp/WebShop
+
+The full upstream training frameworks, environment implementation, datasets,
+model weights, and their runtime assets are not distributed in this repository.
+Their respective licenses apply when obtained separately.
+
+Research references and the scope of this distribution are documented in README.md
+and the attached manuscript.

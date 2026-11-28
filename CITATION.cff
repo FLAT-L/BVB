@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use BVB, please cite this repository and its algorithm manuscript."
+type: software
+title: "Binary Vector Boost: Simple Frontier-Based Advantages for Multi-Criterion Agent Learning"
+authors:
+  - family-names: Li
+    given-names: Chunhui
+    affiliation: "City University of Hong Kong (Dongguan)"
+  - family-names: Peng
+    given-names: Churui
+    affiliation: "City University of Hong Kong (Dongguan)"
+repository-code: "https://github.com/FLAT-L/BVB"
+url: "https://github.com/FLAT-L/BVB"
+date-released: 2026-11-28
+license: Apache-2.0
+keywords:
+  - reinforcement-learning
+  - language-models
+  - multi-objective-optimization
+  - agents
